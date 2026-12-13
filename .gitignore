@@ -1,0 +1,8 @@
+build/
+*.o
+*.out
+*.exe
+flight_sim
+test_altiguard
+.DS_Store
+.vscode/
